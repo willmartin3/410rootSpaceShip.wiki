@@ -1,6 +1,6 @@
 Welcome to the 410rootSpaceShip wiki!
 
-This is a joint project for a CIS 410 course in Maya programming with python.
+This is a joint project for a CIS 410 course in Maya programming with Python.
 
 Amanda Lemkuil &
 Will Martin
