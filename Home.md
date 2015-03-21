@@ -2,7 +2,7 @@ Welcome to the 410rootSpaceShip wiki!
 
 This is a joint project for a CIS 410 course in Maya programming with python.
 
-Amanda Lemkuil
+Amanda Lemkuil &
 Will Martin
 
 Root the folder 410rootSpaceShip as a maya root and open the scene spaceShip_final.ma
